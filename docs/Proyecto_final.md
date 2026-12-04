@@ -58,13 +58,6 @@ Identificar ese movimiento en zigzag fue el principal punto a mejorar durante la
 - Al finalizar la sesión, un compañero se llevó el carrito para revisarlo a detalle y realizarle más pruebas.
 
 
----
-titulo: Sesión 17 - Entrega Final y Cierre del Proyecto
-fecha: 2026
-autor: "David"
-estado: completa
----
-
 # Sesión 17 — Entrega Final y Cierre del Proyecto
 
 ## 1. Pruebas Finales y Resultado del Proyecto
@@ -78,13 +71,15 @@ Un factor determinante para conseguir este resultado fue incorporar las medidas 
 ## 2. Código en Visual Studio Code (Visión, Cinemática y Control)
 
 El script en Python integra:
+
 - **Parámetros físicos y geométricos:** Dimensiones del carrito (`RADIO_RUEDA = 3.25 cm`, `MITAD_DISTANCIA_RUEDAS = 5.25 cm`, `ALTO_CARRITO = 16.5 cm`, `LARGO_PESTANAS = 2.3 cm`), dimensiones del marcador ArUco (`DICT_6X6_250`, `ID_ROBOT = 67`) y distancia de agarre para la pelota.
 - **Percepción y escala:** Detección de pelota verde en espacio HSV y detección del ArUco con compensación de altura (`ALTURA_CAMARA_CM = 150 cm`) para convertir píxeles a centímetros en el plano del piso.
 - **Máquina de estados y control:** Selección de portería con clic y transición entre estados (`ACERCANDOSE`, `ALINEANDOSE`, `EMPUJANDO` y `PELOTA EN META`) con rampa de aceleración, limitación de giro y envío de velocidades por Bluetooth.
 
 ## Codigo de visual studio code
 
-```cpp
+```
+cpp
 import cv2
 import numpy as np
 import serial
@@ -646,12 +641,15 @@ finally:
     if conexion is not None:
         conexion.close()
     print("Programa finalizado.")
-    ```
+    
+
+```
 
 
 Codigo del arduino.
 El firmware del ESP32 recibe las velocidades angulares por Bluetooth ("izq,der\n") y controla ambos motores mediante PWM (ledcAttachChannel / ledcWriteChannel), aplicando un umbral mínimo (PWM_MINIMO = 100) para vencer la zona muerta de giro, saturación a 255 a partir de VELOCIDAD_PWM_COMPLETO = 7.0 rad/s y frenado automático si pasan más de 500 ms sin comandos.
 
+'''
 #include "BluetoothSerial.h"
 
 BluetoothSerial SerialBT;
@@ -777,10 +775,15 @@ void loop() {
   }
 }
 
-    
+'''
+
+
 ## Reflexión Final
 
 El proyecto fue algo bastante entretenido y se aprendió mucho de él. Fue una buena manera de introducirnos a la carrera y realmente sí aprendimos qué era el control, el código, cómo armar el circuito y el Bluetooth. Fue una experiencia bastante única para todos nosotros y realmente sí aprendimos mucho del proyecto, y como equipo sí considero que trabajamos bien.
+
+
+
 
 
 

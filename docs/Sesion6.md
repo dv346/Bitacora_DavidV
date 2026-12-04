@@ -24,8 +24,7 @@ En la actividad se tomo un apunte:
 
 ## 1. Conceptos Fundamentales de Control
 
-- **Error ($e(t)$):** Se define como la diferencia en función del tiempo entre el valor deseado (referencia) y el valor medido en la realidad:
-  $$\text{Error}(t) = \text{Referencia} - \text{Real}$$
+- **Error:** Se define como la diferencia en función del tiempo entre el valor deseado (referencia) y el valor medido en la realidad:
 
 ---
 

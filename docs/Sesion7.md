@@ -1,4 +1,4 @@
-# Sesión 7 — Control PID
+# Sesión 8 — Control PID
 
 # Sesión — Detección de QR / ArUco y Control PID para el Carrito
 
@@ -16,7 +16,7 @@ En esta sesión probamos dos scripts de visión por computadora con **OpenCV** a
 
 ## 2. Código 1: Detección QR/ArUco con Error al Centro y Control PID
 
-```python
+```
 import time
 import cv2
 import numpy as np
@@ -191,5 +191,12 @@ while True:
 cap.release()
 cv2.destroyAllWindows()
 
+```
 
-Explicación del Código 2 (Lectura y visualización):qr_detector.detectAndDecode(frame): Localiza un código QR, devuelve sus vértices (points) y decodifica el texto o enlace guardado (data).cv2.polylines(...) y cv2.putText(...): Dibujan el contorno del QR y muestran el mensaje decodificado sobre el video.aruco_detector.detectMarkers(frame): Detecta marcadores ArUco del diccionario DICT_4X4_50 y extrae su ID numérico para mostrarlo en la terminal.4. Pruebas con el Carrito y Códigos QRAplicación en el carrito: Usar el centro del código/marcador como referencia visual permite que el sistema ubique el objetivo en el cuadro de la cámara y calcule hacia dónde debe orientarse o desplazarse para centrarlo.Diferencia entre ambos scripts: El segundo código sirve para validar que la cámara lee bien los QR y los ArUco, mientras que el primero ya traduce esa posición en un error y una salida PID (Vx, Vy) lista para enviarse al control de movimiento del carrito.
+Explicación del Código 
+
+2 (Lectura y visualización):
+
+qr_detector.detectAndDecode(frame): Localiza un código QR, devuelve sus vértices (points) y decodifica el texto o enlace guardado (data).cv2.polylines(...) y cv2.putText(...): Dibujan el contorno del QR y muestran el mensaje decodificado sobre el video.aruco_detector.detectMarkers(frame): Detecta marcadores ArUco del diccionario DICT_4X4_50 y extrae su ID numérico para mostrarlo en la terminal.4.
+
+ Pruebas con el Carrito y Códigos QRAplicación en el carrito: Usar el centro del código/marcador como referencia visual permite que el sistema ubique el objetivo en el cuadro de la cámara y calcule hacia dónde debe orientarse o desplazarse para centrarlo.Diferencia entre ambos scripts: El segundo código sirve para validar que la cámara lee bien los QR y los ArUco, mientras que el primero ya traduce esa posición en un error y una salida PID (Vx, Vy) lista para enviarse al control de movimiento del carrito.
