@@ -1,6 +1,4 @@
-# Sesión 6 — Control PID
-
-# Sesión — Detección de QR / ArUco y Control PID para el Carrito
+# Sesión 7
 
 ## 1. Resumen de lo realizado en la sesión
 

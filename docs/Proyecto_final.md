@@ -1,4 +1,6 @@
-# Sesión 15 — Kickoff del Proyecto Final
+# Proyecto final
+
+# Sesion 15
 
 ## 1. Propuesta y Diagnóstico Inicial
 
@@ -36,12 +38,8 @@ El desarrollo del proyecto se organizará en cuatro sprints semanales con criter
 - [ ] Conservar la base del diseño del circuito que ya funcionaba correctamente y revisar conexiones.
 - [ ] Actualizar y probar el código en conjunto con Visual Studio Code y la cámara.
 
----
-titulo: Sesión 16 - Revisión de Avance
-fecha: 2026
-autor: "David"
-estado: en progreso
----
+![Proyecto final](recursos/imgs/Proyecto.png)
+
 
 # Sesión 16 — Revisión de Avance
 
@@ -50,6 +48,8 @@ estado: en progreso
 Durante la clase realizamos pruebas con el código que habíamos trabajado previamente. Al inicio, el carrito no se movía, pero posteriormente comenzó a desplazars, sin embargo, su trayectoria presentaba un movimiento en zigzag.
 
 Identificar ese movimiento en zigzag fue el principal punto a mejorar durante la sesión, ya que afecta la estabilidad y precisión del desplazamiento hacia el objetivo.
+
+
 
 ---
 
@@ -641,15 +641,13 @@ finally:
     if conexion is not None:
         conexion.close()
     print("Programa finalizado.")
-    
 
 ```
-
 
 Codigo del arduino.
 El firmware del ESP32 recibe las velocidades angulares por Bluetooth ("izq,der\n") y controla ambos motores mediante PWM (ledcAttachChannel / ledcWriteChannel), aplicando un umbral mínimo (PWM_MINIMO = 100) para vencer la zona muerta de giro, saturación a 255 a partir de VELOCIDAD_PWM_COMPLETO = 7.0 rad/s y frenado automático si pasan más de 500 ms sin comandos.
 
-'''
+```
 #include "BluetoothSerial.h"
 
 BluetoothSerial SerialBT;
@@ -776,6 +774,8 @@ void loop() {
 }
 
 '''
+
+[Ver demostración en video del carro](https://youtube.com/shorts/yfzv5Cwkg5k?si=d3zYMBmLdI93sbpS)
 
 
 ## Reflexión Final

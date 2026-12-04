@@ -5,7 +5,7 @@ autor: "David"
 estado: completa
 ---
 
-# Sesión 7 — Control PID
+# Sesión 6 — Control PID
 
 ## Qué debía lograr hoy
 
