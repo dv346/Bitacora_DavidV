@@ -31,15 +31,15 @@ En la actividad se tomo un apunte:
 
 ## 2. Componentes del Controlador PID en la Práctica
 
-- **$K_p$ (Acción Proporcional):** 
+- **Kd (Acción Proporcional):** 
   - Relacionado con la **aceleración** o la respuesta inmediata ante la magnitud actual del error.
   - Entre mayor sea el error, mayor será el impulso inicial del actuador.
 
-- **$K_d$ (Acción Derivativa):** 
+- **Kp (Acción Derivativa):** 
   - Funciona como el **freno** del sistema.
   - Evalúa la velocidad de cambio del error para anticiparse y evitar rebotes o sobreimpulsos bruscos.
 
-- **$K_i$ (Acción Integral):** 
+- **Ki (Acción Integral):** 
   - Representa la **acumulación de error** a lo largo del tiempo.
   - Sirve para verificar si el sistema ya logró llegar a la meta establecida o si mantiene un desfase persistente para empujarlo a cero.
 
