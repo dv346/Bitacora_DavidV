@@ -1,4 +1,4 @@
-# Sesión — Control del Carrito con Visión ArUco y Bluetooth Serial
+# Sesión 7 
 
 ## 1. Resumen de lo realizado en la sesión
 
@@ -183,6 +183,7 @@ while True:
 cap.release()
 bt.close()
 cv2.destroyAllWindows()
+```
 
 Explicación del Código en Python:frente_X, frente_y y math.atan2(...): Determinan la orientación actual 
 
@@ -192,7 +193,9 @@ Vx y Vy: Calculan la corrección en X y Y mediante la suma de acciones proporcio
 
  Aplican el modelo cinemático diferencial para obtener la velocidad de cada rueda y enviarla por Bluetooth como "izq,der\n".Nota de depuración: En el código original había un par de detalles por revisar al probar en hardware real, como Vy usando error_x*Kp en lugar de error_y*Kp, error_x_ant = error_x faltante, mayúsculas en W vs w, y abrir serial.Serial dentro del while True (conviene abrirlo antes del bucle para evitar saturar el puerto).
 
+```
 BluetoothSerial SerialBT;
+
 
 void setup() {
     Serial.begin(115200);
@@ -248,3 +251,5 @@ void loop() {
         }
     }
 }
+
+```
