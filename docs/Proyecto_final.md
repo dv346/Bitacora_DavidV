@@ -30,7 +30,7 @@ El desarrollo del proyecto se organizará en cuatro sprints semanales con criter
 
 ---
 
-## 4. Checklist de Cirugía del Carro (Mejoras respecto al Proyecto 1)
+## 4. Mejoras respecto al Proyecto 1
 
 - [ ] Reemplazar el chasis roto por el nuevo diseño fabricado por impresión.
 - [ ] Corregir la interferencia y los choques de la rueda delantera con el chasis.
@@ -648,8 +648,6 @@ Codigo del arduino.
 El firmware del ESP32 recibe las velocidades angulares por Bluetooth ("izq,der\n") y controla ambos motores mediante PWM (ledcAttachChannel / ledcWriteChannel), aplicando un umbral mínimo (PWM_MINIMO = 100) para vencer la zona muerta de giro, saturación a 255 a partir de VELOCIDAD_PWM_COMPLETO = 7.0 rad/s y frenado automático si pasan más de 500 ms sin comandos.
 
 ```
-#include "BluetoothSerial.h"
-
 BluetoothSerial SerialBT;
 
 // Motor A (izquierdo)
@@ -781,9 +779,3 @@ void loop() {
 ## Reflexión Final
 
 El proyecto fue algo bastante entretenido y se aprendió mucho de él. Fue una buena manera de introducirnos a la carrera y realmente sí aprendimos qué era el control, el código, cómo armar el circuito y el Bluetooth. Fue una experiencia bastante única para todos nosotros y realmente sí aprendimos mucho del proyecto, y como equipo sí considero que trabajamos bien.
-
-
-
-
-
-
