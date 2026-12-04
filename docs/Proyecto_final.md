@@ -772,8 +772,8 @@ void loop() {
     detenerMotores();
   }
 }
+```
 
-'''
 
 [Ver demostración en video del carro](https://youtube.com/shorts/yfzv5Cwkg5k?si=d3zYMBmLdI93sbpS)
 
